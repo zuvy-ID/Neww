@@ -1,0 +1,1 @@
+4.2.2 source only. Static ZIP, XML and source wiring checks; not compiled or tested on Android. Consent and foreground service behavior must be verified on device.
